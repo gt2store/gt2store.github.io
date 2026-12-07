@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Download — GT Store</title><meta name="description" content="Download Game Toolkit for Windows 10/11.">
+<link rel="icon" href="/favicon.png"><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><div class="wrap"><a class="brand" href="/"><img src="/logo.png" alt="">GT STORE</a>
+<nav class="top"><a class="keep" href="/download/">Download</a><a href="/#features">Features</a><a href="/#pricing">Pricing</a><a href="/#how">How to buy</a><a class="keep" href="/#contact">Contact</a></nav></div></header>
+
+<main class="wrap dl">
+<h1>Download Game Toolkit</h1>
+<p class="lead">One file, no installer. Windows 10 / 11, 64-bit. This link always gives you the newest version.</p>
+<div class="dlbox">
+  <a class="btn big" href="/download/GameToolkit.exe" download>⬇ Download GameToolkit.exe</a>
+  <div class="meta" id="meta">Single .exe</div>
+</div>
+<p class="meta">If your browser says the file is not commonly downloaded, choose <b>Keep</b>.</p>
+
+<h2>Get started</h2>
+<ol class="steps">
+  <li><b>Run GameToolkit.exe.</b> If a blue "Windows protected your PC" screen appears, click <b>More info</b>, then <b>Run anyway</b>.</li>
+  <li><b>Copy your device code</b> — press <b>Copy</b> next to it in the app.</li>
+  <li><b>Get a key</b> in our <a href="https://discord.gg/mbX4yWExNQ" rel="noopener">Discord server</a>: a free 3-day Lite trial, or buy Lite or Pro (<a href="/#pricing">see pricing</a>).</li>
+  <li><b>Paste the key and press Activate.</b></li>
+</ol>
+
+<h2>Updating</h2>
+<p class="meta" style="font-size:16px">Download again from this page and replace your old GameToolkit.exe. Close the old one first. Your settings and key stay on your PC.</p>
+
+<h2>Good to know</h2>
+<ul class="meta" style="font-size:16px">
+  <li>The FPS analyzer needs Game Toolkit to run as administrator; the app offers to restart for you.</li>
+  <li>Games that run as administrator only see Game Toolkit when it runs as administrator too.</li>
+  <li>Some online games forbid macros or third-party input tools. Check the rules of each game you play.</li>
+</ul>
+</main>
+<script>
+fetch('/download/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
+  if(!v)return;
+  var d=new Date(v.date), mb=(v.bytes/1048576).toFixed(1);
+  document.getElementById('meta').innerHTML='Updated '+d.toLocaleDateString(undefined,{year:'numeric',month:'short',day:'numeric'})+
+    ' · '+mb+' MB · build '+v.build+'<br>SHA-256 <code>'+v.sha256.toLowerCase()+'</code>';
+}).catch(function(){});
+</script>
+<footer><div class="wrap"><div>© 2026 GT Store · Thailand · <a href="mailto:gtstore.help@gmail.com">gtstore.help@gmail.com</a></div>
+<nav><a href="/terms">Terms of Service</a><a href="/refund">Refund &amp; Delivery Policy</a><a href="/privacy">Privacy Policy</a></nav></div></footer>
+</body></html>
